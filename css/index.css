@@ -1,55 +1,65 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-body{
+
+body {
     font-family: "Playfair Display", serif;
 }
-a{
+
+a {
     text-decoration: none;
 }
-.sectionA{
+
+.sectionA {
     height: 100vh;
     /* background-color: lightslategray; */
     display: flex;
     flex-direction: column;
     color: white;
 }
-.sectionA-1{
+
+.sectionA-1 {
     height: 20%;
     /* background-color: white; */
     position: relative;
 }
-.sectionA-1A{
+
+.sectionA-1A {
     display: flex;
     justify-content: space-around;
     height: 50%;
     align-items: center;
 }
-.international{
+
+.international {
     display: flex;
     font-size: 12px;
     /* letter-spacing: -1px; */
-    color:white;
+    color: white;
 }
-.icons{
+
+.icons {
     font-size: 14px;
     font-weight: 100;
 }
-.dropdown{
+
+.dropdown {
     font-size: 15px;
     font-weight: 200;
-    color:white;
+    color: white;
 }
-.pan{
+
+.pan {
     font-size: 25px;
     font-weight: 200;
     color: white;
 }
-.sectionA-1B{
+
+.sectionA-1B {
     height: 50%;
     display: flex;
     justify-content: center;
@@ -59,10 +69,12 @@ a{
     font-weight: 600;
     color: white;
 }
-.sectionA-1B a{
+
+.sectionA-1B a {
     color: white;
 }
-.sectionA-2{
+
+.sectionA-2 {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -72,41 +84,148 @@ a{
     gap: 7vh;
     position: relative;
 }
-.season{
+
+.season {
     font-size: 45px;
 }
-.greetings{
+
+.greetings {
     font-size: 14px;
 }
-.gifts{
+
+.gifts {
     font-size: 14px;
     font-weight: 600;
     /* letter-spacing: -1px; */
 }
-.scroll{
+
+.scroll {
     font-size: 14px;
     height: 30px;
 }
-.in{
+
+.in {
     background-color: white;
     width: 1px;
-    height:25px ;
+    height: 25px;
 }
-.middle{
+
+.middle {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
-.both{
+
+.both {
     display: flex;
     gap: 3vw;
 }
-.gifts{
+
+.gifts {
     color: white;
 }
-video{
+
+video {
     position: absolute;
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+.selections {
+    display: flex;
+    justify-content: center;
+    gap: 2vw;
+}
+
+.selections a {
+    color: #252525;
+    font-weight: 900;
+    letter-spacing: 1px;
+
+}
+
+.sectionB {
+    padding-top: 15vh;
+}
+
+.galleryItem {
+    width: 23%;
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    flex-shrink: 0;
+}
+
+.galleryImage {
+    width: 100%;
+    height: 350px;
+    background-color: #ececec;
+    padding: 2vw;
+}
+
+.gallery {
+    padding: 10vh 0 15vh 5vw;
+    display: flex;
+    gap: 5px;
+    overflow-x: scroll;
+}
+
+.gallery::-webkit-scrollbar {
+    height: 5px;
+}
+.gallery::-webkit-scrollbar-track{
+background-image: linear-gradient(to bottom,white 90%,#ececec 90%);
+    margin: 0 7vw 0 7vw;
+    border-radius: 10px;
+}
+.gallery::-webkit-scrollbar-thumb{
+background-color: #00283c;
+background-clip: padding-box;
+}
+.gallerySmall {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    gap: 3px;
+}
+
+.smallimage {
+    height: 100%;
+    flex: 1;
+    background-color: #ececec;
+    padding: 5px;
+}
+
+.conquest {
+    color: black;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.descrip {
+    color: #666;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.amount {
+    font-weight: 700;
+    font-size: 14px;
+    color: #666;
+}
+
+.imge {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.four {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    color: #00283c;
+    font-size: 18px;
 }
