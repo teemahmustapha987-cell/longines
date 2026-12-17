@@ -345,3 +345,98 @@ video {
     display: flex;
     gap: 3vw;
 }
+.sectionF{
+     padding-top: 15vh;
+    margin-bottom: 20vh;
+}
+
+.sectionG{
+    display: flex;
+    padding-top: 15vh;
+    justify-content: center;
+    gap: 1vw;
+}
+
+.sectionG1{
+    width: 48%;
+    height: 95vh;
+    /* background-image: url(../image/mwatch.avif);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 6vw;
+    gap: 5vh; */
+    overflow: hidden;
+}
+
+.innerG1{
+    width: 100%;
+    height: 100%;
+    background-image: url(../image/GMAIN1.avif);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 3vw 7vw;
+    gap: 5vh;
+    transition: all 0.8s ease-in-out;
+    
+
+}
+
+.innerG1:hover{
+    transform: scale(1.1);
+    /* transition: all 0.5s ease-in-out ; */
+}
+
+.sectionG2{
+    width: 48%;
+    height: 95vh;
+    /* background-image: url(../image/wwatch.avif);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 6vw;
+    gap: 5vh; */
+    overflow: hidden;
+}
+
+.innerG2{
+    width: 100%;
+    height: 100%;
+    background-image: url(../image/GMAIN2.avif);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5vh;
+    transition: all 0.8s ease-in-out;
+    padding: 3vw 7vw;
+}
+
+.innerG2:hover{
+    transform: scale(1.1);
+}
+
+.largeG{
+    font-size: 40px;
+    color: white;
+    text-align: center;
+
+}
+
+.mergeG{
+    font-size: 16px;
+    color: white;
+    font-weight: 600;
+}
+.larges{
+    color:#00283c;
+}
+
