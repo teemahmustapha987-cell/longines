@@ -355,6 +355,7 @@ video {
     padding-top: 15vh;
     justify-content: center;
     gap: 1vw;
+    margin-bottom: 16vh;
 }
 
 .sectionG1{
@@ -438,5 +439,42 @@ video {
 }
 .larges{
     color:#00283c;
+}
+.sectionH{
+
+}
+.sectionH1{
+    font-size: 35px;
+    font-weight: 700;
+    text-align: center;
+    color: black;
+}
+.sectionH2C{
+    height: 65vh;
+    width: 25vw;
+    background-color: aquamarine;
+}
+.sectionH2B{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #00283c;
+    font-weight: 700;
+    gap: 4vh;
+}
+.sectionH2B a{
+    color: #00283c;
+}
+.sectionH2A{
+    padding-top: 10vh;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.imagin{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: static;
 }
 
